@@ -1,0 +1,1 @@
+-- Schema placeholder: domain tables will be defined here in a future step.
